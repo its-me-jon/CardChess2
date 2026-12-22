@@ -1,0 +1,18 @@
+# Maven
+target/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# VS Code workspace state (keep shared settings and launch configs)
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+
+# OS files
+.DS_Store
+Thumbs.db
